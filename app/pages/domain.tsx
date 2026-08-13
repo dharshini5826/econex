@@ -1,0 +1,1 @@
+export const Domain="https://econex.kongu.edu";
